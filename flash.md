@@ -1,0 +1,1 @@
+C:\Users\ernao\Downloads>esptool --port COM5 --baud 115200 write_flash -fm dio --flash_size=detect 0 esp8266-20180511-v1.9.4.bin
